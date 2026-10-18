@@ -1,20 +1,21 @@
 # Canary Metric Lint
 
-Check canary rollout plans for metric, threshold, and rollback gaps.
-
 ![Canary Metric Lint cover](assets/readme-cover.svg)
 
-## Inspection line
+Check canary rollout plans for metric, threshold, and rollback gaps.
 
-![Workflow diagram](assets/readme-diagram.svg)
+`Python`
 
-## Decision points
+## Start here
 
-- `missing-metric` - canary metric is missing (high); choose a user-impact metric.
-- `missing-threshold` - canary threshold is unclear (medium); define stop or rollback threshold.
-- `unknown-rollback` - rollback is unclear (low); link rollback command or runbook.
+```bash
+git clone https://github.com/mertefekurt/canary-metric-lint.git
+cd canary-metric-lint
+python -m pip install -e ".[dev]"
+canary-metric-lint examples/sample.txt
+```
 
-## Code trail
+## Project map
 
 ```text
 .github/        CI workflow
@@ -23,11 +24,8 @@ src/            package source
 tests/          test coverage
 ```
 
-## Try the fixture
+## Repository
 
-```bash
-git clone https://github.com/mertefekurt/canary-metric-lint.git
-cd canary-metric-lint
-python -m pip install -e ".[dev]"
-canary-metric-lint examples/sample.txt
-```
+[Open the source on GitHub →](https://github.com/mertefekurt/canary-metric-lint)
+
+[MIT License](LICENSE)
